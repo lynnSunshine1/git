@@ -1,4 +1,7 @@
-Thanks for taking the time to contribute to Git! Please be advised that the
+
+cd /workspaces/git
+make -j4
+./bin-wrappers/git --versionThanks for taking the time to contribute to Git! Please be advised that the
 Git community does not use github.com for their contributions. Instead, we use
 a mailing list (git@vger.kernel.org) for code submissions, code reviews, and
 bug reports. Nevertheless, you can use GitGitGadget (https://gitgitgadget.github.io/)
